@@ -1,0 +1,19 @@
+# legaltech-contact-intake-email
+
+> TypeScript matter intake route that sends accepted legal-tech contact forms to a team inbox.
+
+## What this repository proves
+
+User outcome: A focused matter decision and inbox delivery workflow for a legal-tech contact form.
+Use case: legal-contact-routing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.email.send`
+
+Infrai capabilities used: email.send
+Runnable entry points: see README.md
+Verification sources: `test/matter_intake.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt

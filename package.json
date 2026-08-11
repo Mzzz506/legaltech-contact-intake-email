@@ -1,0 +1,1 @@
+{"name":"legaltech-contact-intake-email","private":true,"type":"module","scripts":{"test":"tsx test/matter_intake.test.ts","demo":"tsx scripts/send_demo.ts"},"devDependencies":{"tsx":"^4.19.0","typescript":"^5.6.0"}}
