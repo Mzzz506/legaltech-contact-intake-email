@@ -1,8 +1,8 @@
 # Route a Legal-Tech Contact Form to Email
 
-I wired a contact form for a legal-tech side project and shipped the first version in an afternoon. Infrai keeps the delivery step to one key and one small REST call, so the domain code stays about matters instead of vendors. A submission becomes a matter intake, the accept/decline decision runs before any API call, and accepted matters hit the team inbox with signed-document and deadline context.
+I wired a contact form for a legal-tech side project and built this TypeScript example after shipping it. A submission becomes a matter intake. The accept/decline decision runs before any API call. Accepted matters hit the team inbox with signed-document and deadline context. First version took me an afternoon.
 
-The code uses `infrai.email.send`, while the domain code stays about matters rather than vendors.
+Infrai keeps the delivery step to one key and one small REST call. The code uses `infrai.email.send`, while the domain code stays about matters rather than vendors.
 
 ## The workflow I ship
 
@@ -41,7 +41,7 @@ MIT
 
 ## Setting up for real use: Legaltech Contact Intake Email
 
-The code stays simple on purpose — here's what to set up before going live: The details below apply to Legaltech Contact Intake Email.
+The code stays simple on purpose. Here's what to set up before going live. The details below apply to Legaltech Contact Intake Email.
 
 **Account & key**
 
